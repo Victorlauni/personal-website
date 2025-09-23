@@ -1,14 +1,10 @@
 <script lang="ts">
+	import TerminalSimCommand from '../terminal-sim-command.svelte';
 </script>
 
-<section>
-    <p>
-        Hi there! I'm Victor Lau.
-    </p>
-    <p>
-        Just a ordinary guy who loves playing around with code and building stuff.
-    </p>
-    <p>
-        Hopefully not being replaced by AI anytime soon. :p
-    </p>
-</section>
+<TerminalSimCommand command="cat ~/hello-there.md" />
+<span>
+	Hi there! I'm Victor Lau. <br />
+	Just a ordinary guy who loves playing around with code and building stuff. <br />
+	Hopefully not being replaced by AI anytime soon. :p
+</span>

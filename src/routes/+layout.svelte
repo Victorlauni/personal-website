@@ -24,7 +24,6 @@
 </svelte:head>
 
 <Navbar />
-<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="xs:px-4 container mx-auto px-4 sm:px-6 lg:px-8">
 	{@render children?.()}
 </div>
-
