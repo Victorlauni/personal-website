@@ -26,7 +26,7 @@
 </script>
 
 <TerminalSimCommand command="fastfetch" />
-<div class="flex w-fit flex-col gap-4 rounded-lg font-mono sm:flex-row lg:gap-6">
+<div class="flex w-full flex-col gap-4 rounded-lg font-mono sm:flex-row lg:gap-6">
 	<div
 		class="flex flex-col items-center justify-center text-xs select-none md:items-end md:text-sm lg:text-base xl:text-lg"
 	>

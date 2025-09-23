@@ -8,4 +8,7 @@
 body {
 	@apply bg-sky-50 text-gray-800;
 	@apply text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl;
+	transition:
+		background-color 0.3s,
+		color 0.3s;
 }
